@@ -1,0 +1,79 @@
+.explore-page {
+    padding-top: 100px;
+    min-height: 100vh;
+    padding-bottom: 4rem;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.page-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    background: var(--accent-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.page-header p {
+    color: var(--text-muted);
+}
+
+.destinations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.destination-card {
+    overflow: hidden;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-image {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.card-content {
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.dest-info h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+}
+
+.dest-info .country {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.dest-price {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.dest-price .label {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.dest-price .price {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--secondary);
+}

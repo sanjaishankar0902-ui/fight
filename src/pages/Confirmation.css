@@ -1,0 +1,160 @@
+.confirmation-page {
+    padding-top: 100px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 4rem;
+}
+
+.success-message {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.success-icon {
+    color: #10b981;
+    margin-bottom: 1rem;
+    animation: bounce 1s;
+}
+
+.success-message h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.success-message p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+.ticket-card {
+    width: 100%;
+    max-width: 600px;
+    padding: 0;
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+
+.ticket-header {
+    background: var(--accent-gradient);
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.booking-ref {
+    font-family: monospace;
+    font-size: 1.1rem;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.ticket-body {
+    padding: 2rem;
+}
+
+.ticket-route {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+.port {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.port .code {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.port .time {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0.25rem 0;
+}
+
+.port .city {
+    color: var(--text-muted);
+}
+
+.flight-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 1rem;
+}
+
+.flight-num {
+    font-size: 0.9rem;
+    color: var(--secondary);
+}
+
+.dashed-line {
+    color: var(--text-muted);
+    opacity: 0.5;
+    margin: 0.5rem 0;
+}
+
+.ticket-footer {
+    border-top: 1px dashed var(--glass-border);
+    padding-top: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.confirmation-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.confirmation-actions .btn-primary {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.home-link {
+    color: var(--text-muted);
+    transition: color 0.2s;
+}
+
+.home-link:hover {
+    color: var(--text);
+}
+
+@keyframes bounce {
+
+    0%,
+    20%,
+    50%,
+    80%,
+    100% {
+        transform: translateY(0);
+    }
+
+    40% {
+        transform: translateY(-20px);
+    }
+
+    60% {
+        transform: translateY(-10px);
+    }
+}
+
+@media (max-width: 600px) {
+    .ticket-route {
+        flex-direction: column;
+        gap: 2rem;
+        align-items: center;
+    }
+}

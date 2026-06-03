@@ -1,0 +1,161 @@
+.booking-page {
+    padding-top: 100px;
+    min-height: 100vh;
+    margin-bottom: 4rem;
+}
+
+.page-title {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.booking-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
+
+.booking-form-section {
+    padding: 2rem;
+}
+
+.booking-form-section h2 {
+    font-size: 1.25rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--secondary);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.booking-form-section input {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    padding: 12px;
+    border-radius: 8px;
+    color: white;
+    margin-top: 0.5rem;
+}
+
+.booking-form-section input:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.payment-section {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--glass-border);
+}
+
+.payment-placeholder {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px dashed var(--glass-border);
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.secure-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: #10b981;
+    margin-top: 0.5rem;
+}
+
+.confirm-btn {
+    width: 100%;
+    font-size: 1.1rem;
+}
+
+/* Summary Sidebar */
+.flight-summary {
+    padding: 1.5rem;
+    height: fit-content;
+    position: sticky;
+    top: 100px;
+}
+
+.flight-summary h3 {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.summary-route {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.summary-route .line {
+    flex: 1;
+    height: 2px;
+    background: var(--text-muted);
+    margin: 0 1rem;
+    opacity: 0.3;
+}
+
+.summary-airline {
+    color: var(--secondary);
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.summary-date {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+.price-breakdown {
+    border-top: 1px solid var(--glass-border);
+    padding-top: 1rem;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.price-row.total {
+    color: var(--text);
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-top: 0.5rem;
+}
+
+@media (max-width: 768px) {
+    .booking-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .flight-summary {
+        position: static;
+        order: -1;
+        /* Show summary at top on mobile */
+    }
+}
